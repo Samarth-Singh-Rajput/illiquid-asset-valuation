@@ -1,0 +1,8 @@
+{
+  "isin": "TARGET-DEMO",
+  "face_value": 1000.0,
+  "coupon_rate": 0.0725,
+  "years_to_maturity": 5.0,
+  "coupon_frequency": 2,
+  "rating": "BBB"
+}
